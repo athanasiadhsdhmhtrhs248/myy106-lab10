@@ -1,17 +1,19 @@
 /* General styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333333;
+    background-color: #F0F7FF;
+    color: #0F172A;
     margin: 0;
     padding: 0;
 }
 
 /* Header */
 header {
-    background-color: #ffffff;
+    background-color: #1E3A8A;
+    color:  #FFFFFF;
     padding: 25px;
 }
+header a { color: #93C5FD; }
 
 /* Personal information */
 .profile-container {
@@ -24,47 +26,78 @@ header {
     width: 140px;
     height: 140px;
     border-radius: 50%;
-    border: 3px solid #2c3e50;
-}
-
-#myAddress {
+    border: 3px solid #93C5FD;
 
 }
 
-#myAddress h2 {
+#myAddress { font-style: normal;
+    line-height: 1.7; 
+
+}
+
+#myAddress h2 { margin: 0 0 8px 0;
+    margin-bottom: 10px;
+   font-size: 26px; 
 
 }
 
 /* Navigation */
 .main-navigation {
-
+	display: inline-flex;
+	justify-content: center;
+	gap: 15px;
+	flex-wrap: wrap;
+    text-align: center;
+    font-size: 18px;
+    padding: 10px 0;
 }
+
 
 .main-navigation a {
-
-}
-
-.main-navigation a:hover {
-
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 8px 16px;
+    font-weight: bold;
+    background-color: #0F172A;
+    padding: 8px 16px;
+    border-radius: 6px;
+    margin: 0 5px;
+    align-items: center;
 }
 
 /* Main content */
-main {
+main {width: 75%;
+    margin: 30px auto;
+    color: #0F172A;
 
 }
 
 /* Sections */
-section {
+section {background-color: #FFFFFF;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #1E3A8A;
+    box-shadow: 0 2px 5px rgba(15, 23, 42, 0.08);
 
+}
+#personal-info {
+    background-color: transparent;
+    border-left: none;
+    box-shadow: none;
+    padding: 0;
+    margin-bottom: 0;
 }
 
 /* Section headings */
-.highlighted {
+.highlighted {color: #0F172A;
+    border-bottom: 2px solid #1E3A8A;
+    padding-bottom: 6px;
 
 }
 
 /* Lists */
-ul {
+ul {line-height: 1.8;
 
 }
 
@@ -77,6 +110,10 @@ table, td, th {
 }
 
 /* Footer */
-footer {
+footer {background-color: #0F172A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
 
 }
